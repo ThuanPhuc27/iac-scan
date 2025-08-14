@@ -39,24 +39,14 @@ cd /path/to/terraform
 snyk iac test --json | snyk-to-html -o terraform-report.html
 ```
 
-### 5. Xem báo cáo
-Mở file HTML bằng trình duyệt:
-```bash
-# Windows
-start report.html
-# Mac
-open report.html
-# Linux
-xdg-open report.html
-```
 
-## Giải thích kết quả
+### 5. Giải thích kết quả
 - **Critical/High**: Lỗ hổng nghiêm trọng, cần khắc phục ngay.
 - **Medium/Low**: Cảnh báo bảo mật, xem xét tùy ngữ cảnh.
 - **Ignored Issues**: Lỗ hổng bị bỏ qua (nếu có).
 
 
-## Tùy chỉnh quét
+### 6. Tùy chỉnh quét
 - Quét thư mục cụ thể:
   ```bash
   snyk iac test ./path/to/files --json | snyk-to-html -o custom-report.html
